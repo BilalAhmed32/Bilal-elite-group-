@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Transport | BILAL ELITE GROUP</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#c9c6c5",
+                    "primary": "#f2ca50",
+                    "inverse-primary": "#735c00",
+                    "outline": "#99907c",
+                    "on-background": "#e2e2e2",
+                    "outline-variant": "#4d4635",
+                    "error-container": "#93000a",
+                    "on-tertiary-container": "#454544",
+                    "on-primary-fixed-variant": "#574500",
+                    "tertiary": "#d0cdcd",
+                    "primary-container": "#d4af37",
+                    "error": "#ffb4ab",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-tint": "#e9c349",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "on-primary-fixed": "#241a00",
+                    "on-primary-container": "#554300",
+                    "on-secondary-fixed-variant": "#474646",
+                    "on-surface-variant": "#d0c5af",
+                    "on-secondary": "#313030",
+                    "secondary": "#c9c6c5",
+                    "on-primary": "#3c2f00",
+                    "surface-container": "#1e2020",
+                    "surface-bright": "#37393a",
+                    "on-secondary-container": "#bab8b7",
+                    "surface-dim": "#121414",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-on-surface": "#2f3131",
+                    "tertiary-fixed": "#e5e2e1",
+                    "background": "#121414",
+                    "secondary-container": "#4a4949",
+                    "surface-variant": "#333535",
+                    "surface": "#121414",
+                    "surface-container-high": "#282a2b",
+                    "on-surface": "#e2e2e2",
+                    "secondary-fixed": "#e5e2e1",
+                    "on-error": "#690005",
+                    "primary-fixed": "#ffe088",
+                    "on-error-container": "#ffdad6",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "tertiary-container": "#b4b2b2",
+                    "on-tertiary": "#313030",
+                    "primary-fixed-dim": "#e9c349",
+                    "surface-container-low": "#1a1c1c",
+                    "surface-container-highest": "#333535",
+                    "surface-container-lowest": "#0c0f0f"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "margin-mobile": "24px",
+                    "margin-desktop": "80px",
+                    "gutter": "32px",
+                    "container-max": "1440px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["Playfair Display"],
+                    "display-lg-mobile": ["Playfair Display"],
+                    "display-lg": ["Playfair Display"],
+                    "headline-md": ["Playfair Display"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "body-md": ["Hanken Grotesk"],
+                    "label-caps": ["Hanken Grotesk"]
+            },
+            "fontSize": {
+                    "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                    "display-lg-mobile": ["40px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display-lg": ["64px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "label-caps": ["12px", {"lineHeight": "1", "letterSpacing": "0.15em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-card {
+            background: rgba(30, 32, 32, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(212, 175, 55, 0.15);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(12, 15, 15, 0) 0%, rgba(12, 15, 15, 1) 100%);
+        }
+        .text-glow {
+            text-shadow: 0 0 15px rgba(242, 202, 80, 0.4);
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #0c0f0f;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #f2ca50;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary selection:text-on-primary overflow-x-hidden">
+<!-- TopNavBar Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md dark:bg-surface/80 border-b border-outline-variant/30 shadow-[0_4px_30px_rgba(0,0,0,0.1)] transition-all duration-500 ease-in-out">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-desktop h-20">
+<div class="font-headline-sm text-headline-sm font-bold text-primary tracking-tighter uppercase">BILAL ELITE GROUP</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-body-md text-body-md tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Real Estate</a>
+<a class="font-body-md text-body-md tracking-widest uppercase text-primary border-b-2 border-primary pb-1" href="#">Transport</a>
+<a class="font-body-md text-body-md tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Tour &amp; Travels</a>
+<a class="font-body-md text-body-md tracking-widest uppercase text-on-surface-variant hover:text-primary transition-colors duration-300" href="#">Hotels &amp; Resorts</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-2 font-label-caps tracking-[0.2em] hover:brightness-110 transition-all uppercase">Inquire</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A sleek Gulfstream private jet parked on a wet runway at twilight. The scene is illuminated by dramatic golden spotlights that reflect off the carbon fiber exterior. The background shows a modern airport terminal with a deep obsidian sky and golden light streaks, embodying ultra-modern luxury and cinematic prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB3SI-Mdu2C12msP_UAd1xqTc9voEg9A11ZcpL_1P7rECqYXcBRT9bpsXb216nB_TRhnHQaphkzZ_PFfHqsF3IOjAhpvMNORFUdphy54un0fKnpUqHkvclA1rBID262XLyVpgZJHeveq-m94LNhSVY5cw80Vtrx4_xv2suw_o-ycc5Ahfs37vgPOiIOePOnYrD8JWNBUb5EaHOtb-5pYoqF1jx3PueLem88MsY81mS1FRGtr6JwKDtSJ5Yj7vRTh13W3VW4kvk99c1k"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-margin-desktop pb-24 w-full">
+<div class="max-w-3xl">
+<span class="font-label-caps text-primary tracking-[0.4em] mb-4 block">PREMIER MOBILITY</span>
+<h1 class="font-display-lg text-display-lg mb-8 leading-tight">Mastery of the <br/><span class="text-primary italic">Global Horizon.</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 max-w-xl">From high-altitude private jet charters to precision-managed executive chauffeur fleets, we define the benchmark for elite transit.</p>
+<div class="flex gap-6">
+<button class="bg-primary text-on-primary px-10 py-4 font-label-caps tracking-[0.2em] hover:scale-105 transition-transform flex items-center gap-2">
+                        BOOK NOW <span class="material-symbols-outlined">north_east</span>
+</button>
+<button class="border border-primary text-primary px-10 py-4 font-label-caps tracking-[0.2em] hover:bg-primary/10 transition-all">
+                        VIEW FLEET
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Logistics Grid (Bento Style) -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-container-max mx-auto px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-auto md:h-[800px]">
+<!-- Private Jets -->
+<div class="md:col-span-8 group relative overflow-hidden glass-card">
+<img class="w-full h-full object-cover opacity-60 group-hover:scale-105 transition-transform duration-700" data-alt="Interior of an ultra-luxury private jet cabin featuring cream leather reclining seats and polished gold accents. The lighting is soft and ambient with a high-end cinematic feel. Outside the window, a sunset over a cloud layer is visible, emphasizing exclusivity and high-altitude comfort." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuYBstmI_BnyMyquk1F1VQL7MqVRR4bfuEuPd8gPEf9Z0jZjmDJtizj30ze70Uya-5nw8zf47pVqxJPnStklfgxpNvvrgDqL4wwBx8XTfBT-gGkK0-jMzXSkxxwXI7vDSxBAJdOITFYcRFXEeCm2A4dv0pdNmjGqbsq2dZsHoVyGsManRhJtaCAFLeppZ_ifmQdHBdcXTBToJWRk7nfCKJT7WtDbWXf5SzM_DoJLcXx15-Jr_-DUhmCOvrh3JltY9yKG8PG1Y0vcNS"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent p-10 flex flex-col justify-end">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Private Aviation</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">Access a global network of long-range aircraft configured for high-level corporate governance and absolute privacy.</p>
+</div>
+</div>
+<!-- Chauffeur Services -->
+<div class="md:col-span-4 glass-card p-10 flex flex-col justify-between border-l-4 border-l-primary">
+<div>
+<span class="material-symbols-outlined text-primary text-5xl mb-6">person_pin_circle</span>
+<h3 class="font-headline-sm text-headline-sm mb-4">Executive Chauffeurs</h3>
+<p class="font-body-md text-on-surface-variant">Protocol-trained professionals providing seamless ground connectivity across 40+ international financial hubs.</p>
+</div>
+<ul class="space-y-4">
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> 24/7 Command Center</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Multi-lingual Pilots &amp; Drivers</li>
+<li class="flex items-center gap-3 text-on-surface-variant"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Real-time Encryption Tracking</li>
+</ul>
+</div>
+<!-- Luxury Fleet -->
+<div class="md:col-span-4 glass-card p-1 flex items-center justify-center relative overflow-hidden">
+<img class="absolute inset-0 w-full h-full object-cover opacity-40" data-alt="A front view of a black luxury sedan featuring a precision-engineered gold emblem on the hood. The car is positioned in a dark, glossy garage with sharp overhead white LED lighting strips reflecting off its polished surfaces, creating a high-contrast corporate aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaD30rjxJ-pPO0WrhHR-0_Lu5WC-jT_ZlocwKM31sHK2y2ZcQ8NwpelnPskWEIoXRpNFecLJH1iQ5M5_7pzce3Eq_0dWy_YsbNPqYCUuQCrNClsXx91P4A91W5XCw8uzQC2lRNN27oWgarf39J5-UKl82UbgaMZaOWLBxF7MAUZ8cXwnyselUcykjFvebH0ckDTE11DMt2hnevBDIsWwRsrv5QtMFKu8SHeU96yeS-U5GS1DR_RlsH1sly9Q-6MMsYhR0ZOxVG9bEk"/>
+<div class="relative z-10 text-center px-6">
+<h3 class="font-headline-sm text-headline-sm mb-2">Armor Grade Fleet</h3>
+<p class="font-body-md text-on-surface-variant">Class-leading security for VIP transport.</p>
+</div>
+</div>
+<!-- Global Hubs -->
+<div class="md:col-span-8 glass-card overflow-hidden">
+<div class="flex flex-col md:flex-row h-full">
+<div class="flex-1 p-10 flex flex-col justify-center">
+<h3 class="font-headline-md text-headline-md text-primary mb-4">Inter-Continental Logistics</h3>
+<p class="font-body-md text-on-surface-variant mb-6">Our strategic hubs in Dubai, London, New York, and Singapore ensure that your transition between air and road is managed with surgical precision.</p>
+<div class="flex gap-4">
+<div class="text-center bg-surface-variant p-4 flex-1">
+<div class="text-primary font-bold text-2xl">45+</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant">Cities</div>
+</div>
+<div class="text-center bg-surface-variant p-4 flex-1">
+<div class="text-primary font-bold text-2xl">120</div>
+<div class="text-xs uppercase tracking-widest text-on-surface-variant">Aircraft</div>
+</div>
+</div>
+</div>
+<div class="flex-1 bg-surface-bright/20 border-l border-outline-variant/30 flex items-center justify-center p-4">
+<div class="w-full h-full bg-surface-container-high rounded-lg flex items-center justify-center border border-primary/20">
+<span class="material-symbols-outlined text-primary/30 text-8xl" style="font-variation-settings: 'FILL' 1;">public</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Interface -->
+<section class="py-32 relative">
+<div class="max-w-container-max mx-auto px-margin-desktop grid md:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-display-lg text-display-lg-mobile md:text-display-lg mb-8">Secure Your <br/><span class="text-primary">Engagement.</span></h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12">Our concierge team operates with absolute discretion. Submit your transit requirements for a bespoke itinerary proposal within 60 minutes.</p>
+<div class="space-y-8">
+<div class="flex gap-6 group">
+<div class="w-12 h-12 rounded-full border border-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">flight_takeoff</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-1">Tailored Itineraries</h4>
+<p class="text-on-surface-variant">Precision planning from origin to final destination.</p>
+</div>
+</div>
+<div class="flex gap-6 group">
+<div class="w-12 h-12 rounded-full border border-primary flex items-center justify-center group-hover:bg-primary group-hover:text-on-primary transition-all">
+<span class="material-symbols-outlined">security</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm mb-1">Elite Protection</h4>
+<p class="text-on-surface-variant">Integrated security protocols for every journey.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="glass-card p-12 shadow-2xl relative overflow-hidden">
+<!-- Light leak effect -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-primary/10 blur-[100px]"></div>
+<h3 class="font-headline-md text-headline-md mb-8">Transit Request</h3>
+<form class="space-y-6">
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">Service Type</label>
+<select class="w-full bg-surface-container border-b border-outline-variant text-on-background py-4 focus:border-primary outline-none appearance-none">
+<option>Private Jet Charter</option>
+<option>Luxury Car Fleet</option>
+<option>Executive Chauffeur</option>
+<option>Helicopter Transfer</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">Priority Level</label>
+<select class="w-full bg-surface-container border-b border-outline-variant text-on-background py-4 focus:border-primary outline-none appearance-none">
+<option>Standard Elite</option>
+<option>Urgent Dispatch</option>
+<option>Diplomatic/VIP</option>
+</select>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">Pickup Location</label>
+<input class="w-full bg-surface-container border-b border-outline-variant text-on-background py-4 focus:border-primary outline-none" placeholder="e.g. Dubai Intl. (DXB)" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label-caps text-on-surface-variant">Full Name</label>
+<input class="w-full bg-surface-container border-b border-outline-variant text-on-background py-4 focus:border-primary outline-none" type="text"/>
+</div>
+<button class="w-full bg-primary text-on-primary font-label-caps py-5 tracking-[0.3em] hover:brightness-110 transition-all mt-8">INITIATE REQUEST</button>
+</form>
+</div>
+</div>
+</section>
+<!-- Fleet Showcase Slider (Simplified Horizontal Scroll) -->
+<section class="py-32 bg-surface-container">
+<div class="max-w-container-max mx-auto px-margin-desktop mb-16 flex justify-between items-end">
+<div>
+<span class="font-label-caps text-primary tracking-[0.4em] mb-4 block">THE INVENTORY</span>
+<h2 class="font-headline-md text-headline-md">Selected Fleet Assets</h2>
+</div>
+<div class="flex gap-4">
+<button class="w-12 h-12 border border-outline-variant flex items-center justify-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-12 h-12 border border-outline-variant flex items-center justify-center hover:border-primary transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="flex gap-gutter overflow-x-auto px-margin-desktop pb-12 custom-scrollbar snap-x">
+<!-- Card 1 -->
+<div class="min-w-[400px] snap-center group">
+<div class="h-[500px] overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A side view of a matte black luxury sedan parked on an asphalt surface at night. Glowing golden tail lights and a sleek aerodynamic profile are highlighted by a single overhead neon light, creating a moody and sophisticated corporate transport atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJ-cEF4I1VMWIM_u7pxcX-9Pcy7p8aHt2Uo98rynSWjazNCzkCzPzR5eKrhSQzGQFIDe6TaCTpSq2hfD-UWXFYiDMBoVKMCkgGk0Iuw_s1DzMk7UPBTna_hsgrCUE6rnqB_VaIBf8IfW1cZLwlo1Vgbm2zo-30EqP8IdI7ccjAHJeeXhLSgmkJ1Y8ECDNtWYMD41G_OS9_42D4-hHYHbD8GeWRWhjPB-vSYuuotnaG0HhPTa7ZEdOn-5w9fUyYClWlGBaNJn3MxJ-o"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-black font-label-caps px-6 py-2">DETAILS</button>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Mercedes-Maybach S-Class</h4>
+<p class="text-on-surface-variant font-label-caps">Ultimate Ground Comfort</p>
+</div>
+<!-- Card 2 -->
+<div class="min-w-[400px] snap-center group">
+<div class="h-[500px] overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A Bombardier Global 7500 private jet taxiing on a runway during a golden hour sunset. The polished white and gold fuselage reflects the warm orange sky, and the long, elegant wings emphasize the aircraft's aerodynamic design and long-range capability." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBygHwCnRj_9aphYdy6i4yx3rI3ZevdT-qK6vkdB1kSkzYnC6E64imLZt-SlO6b__5Bwq5DIu3Ioqqv_AWC8hIpUaULxm4c-2j_J8LmDczQoU7hb7McM9b8LuwSaxKTstpGXiGOYLMruJOX3-Y2HBL0Ne2k36RYNg_z61smfk9z5XnE_VAKu73RumGwMC1_0rcQQhAef-Ce4vJUCSlhHsyo7jy0NcuaQmzMF1LszOK7lqSa-6_4iI7BtDpMANK4ORfzyACa1FAIg7aJ"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-black font-label-caps px-6 py-2">DETAILS</button>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Bombardier Global 7500</h4>
+<p class="text-on-surface-variant font-label-caps">Long-Range Dominance</p>
+</div>
+<!-- Card 3 -->
+<div class="min-w-[400px] snap-center group">
+<div class="h-[500px] overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A dark charcoal Rolls-Royce Cullinan parked in front of a modern glass skyscraper. The Spirit of Ecstasy ornament is captured in sharp focus against a blurred urban background, symbolizing the pinnacle of luxury SUV transport for elite corporate entities." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpSIorglpH48QP-SX3AW4uxHBCmLQkDtkk24LWy3X0POSk8qOq0kpDYwUZQyPnV5rqCIGhCxBYC9gOP97bY77krUD5IGHxw8jXO7jrmZRx96lFHq6CuP_ifH70dZP7KcFH8YU6VSyZvJ_oADbicmxmEm6NuvDgY9iP92tpr_hgZ06okJhA3oyMt-iiHp6fxZad4XBqusLeqcxIHHbnJQN8O37iIGya3DuXFeeQvP6pgJiSrkIAFNNH93pL5ISQZdPqL4UFJc6O7Jfo"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-black font-label-caps px-6 py-2">DETAILS</button>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Rolls-Royce Cullinan</h4>
+<p class="text-on-surface-variant font-label-caps">The Peak of Presence</p>
+</div>
+<!-- Card 4 -->
+<div class="min-w-[400px] snap-center group">
+<div class="h-[500px] overflow-hidden mb-6 relative">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="A sleek black executive helicopter on a private landing pad on top of a skyscraper. The city lights of Dubai are visible in the background under a starry night sky, highlighting the efficiency and luxury of urban air mobility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDpUOfX5TmkirIllO9h_A4YvDN2hrKmAOVGPiXPFhJkDhUN-u2Ieo463wYiSJZMokoDOLy8JLogy5kQTWS8fngbCmu9jgMVBOD7JUi4PvUOVPdObGS4YX_C6KppdtxSKeCLxzk_OUD56cdV2zxFLS5GU0Btmvn6Owzmj9lJv0g0tCTxhagQ_eu4wpWQwYGTMjJwEq-XcOslg6bZlNDdLoKFygXRCeSW4Emz0li9Dv5wkKfQ0_Nsf792YrmFURBueLhWeCIoBqvNf7-Y"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<button class="bg-white text-black font-label-caps px-6 py-2">DETAILS</button>
+</div>
+</div>
+<h4 class="font-headline-sm text-headline-sm">Bell 525 Relentless</h4>
+<p class="text-on-surface-variant font-label-caps">Urban Air Mobility</p>
+</div>
+</div>
+</section>
+<!-- Corporate Footer -->
+<footer class="w-full py-16 bg-surface-dim dark:bg-surface-container-lowest border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter max-w-container-max mx-auto px-margin-desktop">
+<div class="col-span-1">
+<div class="font-headline-md text-headline-md text-primary mb-4 uppercase">BILAL ELITE</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant max-w-xs">The global pinnacle of diversified business services, excellence, and elite asset management.</p>
+</div>
+<div class="col-span-1 flex flex-col gap-3">
+<h5 class="font-label-caps text-primary mb-4">Divisions</h5>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Real Estate</a>
+<a class="font-body-sm text-body-sm text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Transport</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Tour &amp; Travels</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Hotels &amp; Resorts</a>
+</div>
+<div class="col-span-1 flex flex-col gap-3">
+<h5 class="font-label-caps text-primary mb-4">Company</h5>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Investor Relations</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Privacy Policy</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Careers</a>
+<a class="font-body-sm text-body-sm text-on-surface-variant hover:text-primary cursor-pointer hover:translate-x-1 transition-transform duration-200" href="#">Media Center</a>
+</div>
+<div class="col-span-1">
+<h5 class="font-label-caps text-primary mb-4">Inquiries</h5>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-4">global.dispatch@bilalelite.com</p>
+<div class="flex gap-4">
+<div class="w-10 h-10 border border-outline-variant flex items-center justify-center cursor-pointer hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-sm">share</span>
+</div>
+<div class="w-10 h-10 border border-outline-variant flex items-center justify-center cursor-pointer hover:border-primary transition-colors">
+<span class="material-symbols-outlined text-sm">mail</span>
+</div>
+</div>
+</div>
+</div>
+<div class="max-w-container-max mx-auto px-margin-desktop mt-16 pt-8 border-t border-outline-variant/10 flex justify-between items-center">
+<p class="font-body-sm text-body-sm text-on-surface-variant opacity-60">© 2024 Bilal Elite Group. Your Trust, Our Commitment.</p>
+<div class="flex gap-8 text-[10px] uppercase tracking-widest text-on-surface-variant opacity-40">
+<span>ISO 9001 Certified</span>
+<span>Elite Shield Guaranteed</span>
+</div>
+</div>
+</footer>
+<script>
+        // Smooth scroll effect for header
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 100) {
+                nav.classList.add('bg-black/95');
+                nav.classList.remove('bg-surface/80');
+                nav.classList.add('h-16');
+                nav.classList.remove('h-20');
+            } else {
+                nav.classList.remove('bg-black/95');
+                nav.classList.add('bg-surface/80');
+                nav.classList.add('h-20');
+                nav.classList.remove('h-16');
+            }
+        });
+
+        // Hover effect for fleet cards
+        const fleetItems = document.querySelectorAll('.snap-center');
+        fleetItems.forEach(item => {
+            item.addEventListener('mouseenter', () => {
+                item.style.transform = 'translateY(-10px)';
+            });
+            item.addEventListener('mouseleave', () => {
+                item.style.transform = 'translateY(0)';
+            });
+        });
+    </script>
+</body></html>
